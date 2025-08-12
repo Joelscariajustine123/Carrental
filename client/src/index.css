@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+*{
+  font-family: "Outfit", sans-serif;
+}
+
+:root {
+  --color-primary: #2563E8;
+  --color-primary-dull: #1F5808;
+  --color-light: #F1FSF9; /* This value seems off — see below */
+  --color-borderColor: #c4c7d2;
+}
